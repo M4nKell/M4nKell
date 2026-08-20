@@ -1,4 +1,4 @@
- ## Hello there
+ ## About me
 _________________________________________________________________________________________________
 - Currently working on a home server and a breadboard starter kit
 - Currently learning basic coding ad hardware essentials
